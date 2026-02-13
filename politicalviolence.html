@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Political Violence</title>
+  <style>
+    /* Reset page */
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      display: flex;
+      flex-direction: column; /* vertical stacking: main + footer */
+      background: #111;
+      color: #eee;
+      font-family: 'Futura ND', sans-serif;
+    }
+
+    /* Wrap sidebar + content together */
+    .main {
+      display: flex;
+      flex: 1; /* take up all available space */
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 200px;
+      background: #1a1a1a;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+    .sidebar a {
+      display: block;
+      color: #ccc;
+      text-decoration: none;
+      margin: 10px 0;
+    }
+    .sidebar a:hover { color: #fff; }
+    .sidebar img {
+      max-width: 150px;
+      margin-bottom: 20px;
+      display: block;
+    }
+
+    /* --------- REPLACE EXISTING footer RULES WITH THIS ----------
+       Make the content area a column flex container so the footer
+       can be pushed to the bottom with margin-top: auto. */
+    .content {
+      flex: 1;                      /* grow to fill available vertical space */
+      display: flex;
+      flex-direction: column;       /* stack content vertically */
+      box-sizing: border-box;
+      padding: 20px;                /* optional padding for page content */
+      min-width: 0;
+    }
+
+    /* make the footer inside the content an explicit centered flex box */
+    .content footer {
+      width: 100%;                 /* span the content column only */
+      display: flex;
+      flex-direction: column;      /* stack social links, then note */
+      align-items: center;         /* center horizontally */
+      justify-content: center;     /* center vertically inside footer box */
+      margin-top: auto;            /* push footer to bottom of .content */
+      padding: 20px 0;
+      box-sizing: border-box;
+      color: #555;
+    }
+
+    /* center the links and allow them to wrap if narrow screens */
+    .content footer .social-links {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    /* the single-line note below the links */
+    .content footer p {
+      margin: 8px 0 0 0;
+      text-align: center;
+      color: #555;
+      font-style: italic;
+    }
+
+    /* remove or override any generic footer rules that may fight this */
+    footer { /* optional safety override - less specific than .content footer */
+      text-align: inherit;
+      width: auto;
+    }
+
+    footer .social-links { margin-bottom: 10px; }
+    footer p { margin: 0; }
+  </style>
+</head>
+<body>
+  <!-- Main (sidebar + content) -->
+  <div class="main">
+    <div class="sidebar">
+      <img src="logo.png" alt="Advancism Logo">
+      <a href="index.html">Home</a>
+      <a href="politicalviolence.html">Political Violence</a>
+      <a href="page1.html">Page 1</a>
+      <a href="page2.html">Page 2</a>
+    </div>
+
+    <div class="content">
+      <h1>Political Violence</h1>
+      <p>
+
+        Political violence is not a tool of progress — it is the surest sign of failure. The following incidents — from clinic bombings and the Oklahoma City bombing (Tim McVeigh), to racially-motivated mass murder (Dylann Roof), the January 6 attack on the U.S. Capitol, the targeted murder/attempts on elected officials and judges (Jo Cox, David Amess, the attack that killed the son of Judge Esther Salas, the assassination and attacks on Minnesota lawmakers), the home invasion and hammer assault on Paul Pelosi, the CDC campus shooter, repeated bomb threats that close schools, the stabbing of Iryna Zarutska, and the recent assassination of Charlie Kirk — are not isolated crimes or “necessary violence.” They are tactical and moral failures that destroy institutions, ruin lives, and set back any real program of advancement.
+        
+  Abortion clinic bombings<br>
+  Tim McVeigh<br>
+  Dylan Roof<br>
+  Attack on the U.S. Capitol<br>
+  Assassination attempt on a federal judge, murder of her son<br>
+  Paul Pelosi<br>
+  Bomb threats closing schools<br>
+  CDC shooter<br>
+  Assassination of Minnesota lawmakers<br>
+  The Murder of Jo Coxs<br>
+  The Murder of David Amess<br>
+  The Stabbing of Iryna Zarutska<br>
+  Assassination of Charlie Kirk
+</p>
+
+
+      <!-- Footer inside content -->
+      <footer>
+        <div class="social-links">
+          <a href="https://reddit.com/u/AdvancismUK" target="_blank">Reddit</a> |
+          <a href="https://twitter.com/AdvancismUK" target="_blank">X</a> |
+          <a href="https://bsky.app/profile/advancismuk.bsky.social" target="_blank">Bluesky</a> |
+          <a href="https://youtube.com/@AdvancismUK" target="_blank">YouTube</a>
+        </div>
+        <p style="color:#555; font-style:italic; margin-top:10px;">Note: This site is currently in development.</p>
+      </footer>
+    </div>
+  </div>
+
+</body>
+</html>
